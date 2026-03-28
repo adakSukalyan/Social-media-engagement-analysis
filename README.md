@@ -69,7 +69,6 @@ social-media-analysis/
 │
 │── README.md
 │── requirements.txt
-│── .gitignore
 ```
 
 ---
